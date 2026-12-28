@@ -60,7 +60,7 @@ def get_flats(
     finally:
         conn.close()
 
-@router.get("/flats/search")
+@router.get("/api/flats/search")
 def search_flats_by_account(account: str):
     conn = get_connection()
 
@@ -97,7 +97,7 @@ def search_flats_by_account(account: str):
     finally:
         conn.close()
 
-@router.get("/flats/{flat_id}")
+@router.get("/api/flats/{flat_id}")
 def get_flat_card(flat_id: int):
     conn = get_connection()
 

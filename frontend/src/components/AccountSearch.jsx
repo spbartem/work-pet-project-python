@@ -18,7 +18,7 @@ function AccountSearch({ onSelect }) {
 
       try {
         const response = await fetch(
-          `${backendUrl}/api/flats/search?account=${encodeURIComponent(
+          `${backendUrl}/flats/search?account=${encodeURIComponent(
             query
           )}`
         );

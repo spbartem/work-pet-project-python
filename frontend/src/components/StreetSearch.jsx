@@ -18,7 +18,7 @@ function StreetSearch({ onSelect }) {
 
             try {
                 const response = await fetch(
-                    `${backendUrl}/api/streets?query=${encodeURIComponent(query)}`
+                    `${backendUrl}/streets?query=${encodeURIComponent(query)}`
                 );
 
                 const data = await response.json();

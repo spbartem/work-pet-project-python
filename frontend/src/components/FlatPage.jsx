@@ -40,7 +40,7 @@ function FlatPage({ flat, onBack, onSelectAccount }) {
 
       try {
         const response = await fetch(
-          `${backendUrl}/api/flats/${flat.flat_id}`
+          `${backendUrl}/flats/${flat.flat_id}`
         );
 
         if (!response.ok) {
@@ -93,19 +93,19 @@ function FlatPage({ flat, onBack, onSelectAccount }) {
       let url = "";
 
       if (activeTab === "fees") {
-        url = `${backendUrl}/api/fees?flat_id=${flat.flat_id}`;
+        url = `${backendUrl}/fees?flat_id=${flat.flat_id}`;
       }
 
       if (activeTab === "payments") {
-        url = `${backendUrl}/api/payments?flat_id=${flat.flat_id}`;
+        url = `${backendUrl}/payments?flat_id=${flat.flat_id}`;
       }
 
       if (activeTab === "claims") {
-        url = `${backendUrl}/api/claims?flat_id=${flat.flat_id}`;
+        url = `${backendUrl}/claims?flat_id=${flat.flat_id}`;
       }
 
       if (activeTab === "discounts") {
-        url = `${backendUrl}/api/discounts?flat_id=${flat.flat_id}`;
+        url = `${backendUrl}/discounts?flat_id=${flat.flat_id}`;
       }
 
       try {

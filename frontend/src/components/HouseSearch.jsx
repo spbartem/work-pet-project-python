@@ -26,7 +26,7 @@ function HouseSearch({ street, onSelect }) {
 
       try {
         const response = await fetch(
-          `${backendUrl}/api/houses?street_id=${street.street_id}&query=${encodeURIComponent(query)}`
+          `${backendUrl}/houses?street_id=${street.street_id}&query=${encodeURIComponent(query)}`
         );
 
         const data = await response.json();

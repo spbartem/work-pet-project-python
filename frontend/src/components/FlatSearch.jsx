@@ -26,7 +26,7 @@ function FlatSearch({ house, onSelect }) {
 
       try {
         const response = await fetch(
-          `${backendUrl}/api/flats?house_id=${house.house_id}&query=${encodeURIComponent(query)}`
+          `${backendUrl}/flats?house_id=${house.house_id}&query=${encodeURIComponent(query)}`
         );
 
         if (!response.ok) {

@@ -24,7 +24,7 @@ function FlatList({ house, onSelect }) {
 
       try {
         const response = await fetch(
-          `${backendUrl}/api/flats?house_id=${house.house_id}`
+          `${backendUrl}/flats?house_id=${house.house_id}`
         );
 
         if (!response.ok) {
